@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html>
+  <head>
+<style>
+*{
+  margin: 0%;
+  padding: 0%;
+  font-family: Arial, Helvetica, sans-serif;
+}
+body{
+  background-color:paleturquoise;
+}
+header{
+    text-align: center;
+    background-color: lightgray;
+    color:black;
+  }
+  hr{
+  border: 3px solid black;
+  }
+  main{
+  display: flex;
+   width: 700px;
+   gap: 50px;
+margin-top: 90px;
+margin-left: 300px;
+text-align: center;
+align-items: center;
+font-size: 30px;
+  }
+.box1{
+  width: 300px;
+  background-color: white;
+height: 200px;
+border-radius: 20px;
+transition: padding 1s ,opacity 1s;
+box-shadow: 10px 10px 3px rgba(0, 0, 0, 0.5);
+color:black;
+}
+.box1:hover{
+ padding: 5px;
+ 
+}
+.box2{
+  background-color:navy;
+   width: 300px;
+   height: 200px;
+   border-radius: 20px;
+   transition: padding 1s ,opacity 1s;
+   box-shadow: 10px 10px 3px rgba(0, 0, 0, 0.5);
+   color: black;
+}
+.box2:hover{
+ padding: 5px;
+
+}
+
+.box3{
+  background-color: gold;
+   width: 300px;
+   height: 200px;
+   border-radius: 20px;
+   transition: padding 1s ,opacity 1s , border 1s;
+  box-shadow: 10px 10px 3px rgba(0, 0, 0, 0.5);
+  color:black;
+}
+.box3:hover{
+ padding: 5px;
+ 
+
+}
+.box3:active{
+  border: 2px solid black;
+}
+
+
+input:checked+label{
+  background-color: goldenrod;
+
+}
+main input{
+  display: none;
+}
+button{
+ width: 180px;
+ color: black;
+ background-color: lightgray;
+ padding: 10px;
+ text-align: center;
+ border: none;
+ border-radius: 10px;
+ margin-left: 570px;
+ margin-top: 130px;
+}
+</style>
+  </head>
+  <body>
+    <header>
+<h1>Find the hidden Treasure...</h1>
+<p>Choose one from the boxes</p>
+<hr> 
+    </header>
+<main>
+
+  <input type="radio" id="box1" name="box1">
+<label class="box1" for="box1" onclick="box1()" id="box1label1">Box1</label>
+
+<input type="radio" id="box2" name="box1">
+<label class="box2" for="box2" id="box1label2" onclick="box2()">Box2</label>
+
+<input type="radio" id="box3" name="box1">
+<label class="box3" for="box3" id="box1label3" onclick="box3()">Box3</label>
+
+
+</main>
+<button onclick="reset()">Replay</button>
+
+<script>
+  function box1(){
+    reset();
+ document.getElementById("box1label1").textContent="you found something";
+  }
+
+   function box2(){
+    reset();
+ document.getElementById("box1label2").textContent="NO Treasure hear";
+  }
+
+     function box3(){
+      reset();
+ document.getElementById("box1label3").textContent="I have found a trap ";
+  }
+ 
+  function reset(){
+document.getElementById("box1label1").textContent="Box1";
+document.getElementById("box1label2").textContent="Box2";
+document.getElementById("box1label3").textContent="Box3";
+
+  }
+ 
+
+ 
+</script>
+
+  </body>
+</html>
+
+
+
+
+
+
+ 

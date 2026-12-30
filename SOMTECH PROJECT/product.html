@@ -1,0 +1,68 @@
+
+  <!DOCTYPE html>
+<html>
+<head>
+<title>SOMTECH</title>
+<link rel="Stylesheet" href="web.css">
+<meta name="viewport" content="width=device-width, initial-scale=10">
+</head>
+<body>
+<header>
+  <h1>
+    SOMTECH
+  </h1>
+  <nav>
+    <a href="web.html">Home</a>
+    <a href="About.html">About</a>
+    <a href="services.html">Services</a>
+    <a href="product.html">Products</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+  <body>
+    
+  <div class="box">
+  <p class="sale1"><span>Wireless Charger</span><br>Quality Accessories to support your everyday Digital needs.<br> 
+   &#8358;7,000<br>
+<button  onclick="sents()">Add to cart</button>
+</p>  
+
+<p class="sale2"><span>USB Charging Cable </span> <br>is a fast charger with a watt of 60 watt, very good,fast and affordable .<br>
+&#8358;7,000<br>
+<button  onclick="sents2()">Add to cart</button><br>
+</p>
+
+<p class="sale3">Fast Charger Adapter<br>is a fast charger with a watt of 60 watt, very good,fast and affordable .<br>
+&#8358;7,000<br>
+<button  onclick="sents3()">Add to cart</button>
+</p>
+
+</div>
+ <h6 class="run" id="sents" style="color: green;"></h6>
+  <h6 class="run1" id="sents2" style="color: green;"></h6>
+   <h6 class="run2" id="sents3" style="color: green;"></h6>
+
+  </body>
+ 
+  <script>
+function sents() {
+  reset();
+  document.getElementById("sents").textContent="Thank you for your review we'll get back to you"
+}
+function sents2() {
+    reset();
+  document.getElementById("sents2").textContent="Thank you for your review we'll get back to you"
+}
+function sents3() {
+    reset();
+  document.getElementById("sents3").textContent="Thank you for your review we'll get back to you"
+}
+
+function reset(){
+  document.getElementById("sents3").textContent=""
+  document.getElementById("sents2").textContent=""
+  document.getElementById("sents").textContent=""
+}
+</script>
+</html>

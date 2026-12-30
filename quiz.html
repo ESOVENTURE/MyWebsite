@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <link rel="stylesheet" href="quiz.css">
+  </head>
+  <body>
+    
+<h1>SOMTECH Quiz Challenge.</h1>
+<div class="container">
+
+   <h2>1.</h2>
+   <h3>Which language is used to structure a webpage</h3>
+
+  <input type="radio" name="quiz" id="ans11" onclick="correct1()">
+  <label class="ans1" for="ans11">HTML</label><br>
+<p id="ans1"></p>
+
+<input type="radio" name="quiz" id="ans22" onclick="correct2()">
+<label class="ans2" for="ans22" >CSS</label><br>
+
+<p class="c" id="ans2"></p>
+
+<input type="radio" name="quiz" id="ans33" onclick="correct3()">
+<label class="ans3" for="ans33" >PYTHON</label>
+<br>
+<p class="c" id="ans3"></p>
+
+<button  onclick="result()">Check Answer</button><p id="result"></p>
+    </div>
+
+    <div class="contain">
+      <h2>2.</h2>
+<h3>Which language is used for styling</h3>
+
+ <input type="radio" name="quiz" id="next1" onclick="next4()">
+<label class="quiz1" for="next1">JAVA</label><br>
+<p class="c" id="next5"></p>
+
+<input type="radio" name="quiz" id="next2" onclick="next5()">
+<label class="quiz2" for="next2" >CSS</label><br>
+<p id="next6"></p>
+
+<input type="radio" name="quiz" id="next3" onclick="next6()">
+<label class="quiz3" for="next3" >C++</label>
+<br>
+<p class="c" id="next7"></p>
+
+
+<button  onclick="results()">Check Answer</button><p id="results"></p>
+    </div>
+    
+<script src="script.js"></script>
+
+
+
+  </body>
+</html>

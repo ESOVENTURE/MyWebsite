@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+  <head>
+<style>
+*{
+  margin: 0%;
+  padding: 0%;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+body{
+  background-color: cornflowerblue;
+}
+.container{
+  background-color: white;
+  width: 350px;
+  border-radius: 12px;
+  align-items: center;
+  margin: 50px auto;
+  box-sizing: border-box;
+  padding: 25px;
+
+}
+
+input{
+  width: 300px;
+  padding: 10px;
+  margin: 8px 0px ;
+  border-radius: 5px;
+  border: 1px solid black;
+  color: black;
+  
+}
+
+select{
+  width: 300px;
+  padding: 10px;
+  margin: 8px 0px;
+   border-radius: 5px;
+  border: 1px solid black;
+  color: black;
+}
+label{
+display: block;
+}
+.box input{
+width: 20px;
+display:inline-flex ;
+}
+</style>
+
+
+  </head>
+  <body>
+    <form class="container">
+      <h1>Place your Order</h1>
+      <input type="text" placeholder="Fullname" required>
+      <br>
+   <input type="tel" placeholder="Phone number" required>
+   <br>
+   <label>Types of cloth</label>
+
+   <select>   
+<option>Choose one</option>
+<option>Polos</option>
+<option>Trouser</option>
+<option>Shirts</option>
+<option>shorts</option>
+<option>Singlets</option>
+<option>Senators</option>
+<option>Natives</option>
+<option>Duvet</option>
+<option>suits</option>
+
+   </select>
+   <br>
+  
+   <label>Number of cloth</label>
+   <input type="number">
+   <br>
+
+ <label>Do you want to Starch</label>
+    <div class="box">
+<input type="radio" name="yes"  value="yes"> yes<br>
+<input type="radio" name="No"  value="No"> No
+</div>
+
+<br>
+<input type="text" placeholder="customer address" required>
+
+<br>
+
+<input type="submit">
+
+    </form>
+  </body>
+</html>
